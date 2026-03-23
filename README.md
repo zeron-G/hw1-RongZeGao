@@ -13,7 +13,7 @@
 
 ## About This Repository
 
-This repository is my submission for **Homework 1: Coding Assistant Onboarding** in BU.610.740 at Johns Hopkins University. It demonstrates a complete workflow of using AI coding assistants ([Claude Code Max](https://claude.ai) & [Codex Pro](https://openai.com)) to generate a draft file, then manually editing it to add personal depth and technical specificity, all tracked through Git commits.
+This repository is my submission for **Homework 1: Coding Assistant Onboarding** in BU.610.740 at Johns Hopkins University. It demonstrates using AI coding assistants ([Claude Code Max](https://claude.ai) & [Codex Pro](https://openai.com)) to generate a draft, iterating on it with personal revisions, and tracking the workflow through Git.
 
 ## Repository Structure
 
@@ -21,7 +21,7 @@ This repository is my submission for **Homework 1: Coding Assistant Onboarding**
 hw1-RongZeGao/
 ├── README.md              ← You are here
 ├── assistant_draft.md     ← AI-generated draft about me & autonomous AI agents
-└── final_version.md       ← Manually edited version with personal revisions
+└── final_version.md       ← Revised version with deeper technical details
 ```
 
 ## Workflow & Git Steps
@@ -29,17 +29,20 @@ hw1-RongZeGao/
 | Step | Action | Command |
 |:----:|--------|---------|
 | 1 | Initialized local repo | `git init` |
-| 2 | Created empty project files | `touch README.md assistant_draft.md final_version.md` |
+| 2 | Created project files | `touch README.md assistant_draft.md final_version.md` |
 | 3 | Committed initial setup | `git add . && git commit` |
-| 4 | Used Claude Code Max to generate draft | Prompted assistant inside project folder |
+| 4 | Generated draft with Claude Code Max | Prompted assistant inside project folder |
 | 5 | Committed assistant draft | `git add assistant_draft.md && git commit` |
-| 6 | Copied draft → final, made manual edits | Edited in VS Code without assistant |
+| 6 | Created final version with revisions | Iterated on draft → `final_version.md` |
 | 7 | Committed final version | `git add final_version.md && git commit` |
-| 8 | Updated README & pushed | `git push -u origin master` |
+| 8 | Refined both files | Improved visuals, added architecture table |
+| 9 | Updated README & pushed | `git push -u origin master` |
 
 ## Commit History
 
 ```
+2452926 Improve draft and final version with richer content and visuals
+343218b Add complete README with workflow, commit history, and video placeholder
 5e62d05 Add manually edited final version with personal revisions
 de76ffb Add assistant-generated draft with AI agent introduction
 d0ad0e7 Initial repository setup with empty project files
@@ -47,13 +50,13 @@ d0ad0e7 Initial repository setup with empty project files
 
 ## Coding Assistants Used
 
-- **[Claude Code Max](https://claude.ai)** (Anthropic) — Primary assistant. Used to generate the initial `assistant_draft.md` with structured content about my background and research interests. Claude excelled at producing well-organized markdown with accurate technical details about my ANIMA project.
+- **[Claude Code Max](https://claude.ai)** (Anthropic) — Primary assistant for this course. Used to generate `assistant_draft.md`, structure markdown, and manage the Git workflow. Particularly strong at understanding project context (it read my ANIMA repo directly) and producing technically accurate content.
 
-- **[Codex Pro](https://openai.com)** (OpenAI) — Secondary assistant. Available for code generation and review tasks throughout the course.
+- **[Codex Pro](https://openai.com)** (OpenAI) — Secondary assistant for code generation and review tasks.
 
 ## Walkthrough Video
 
-> **[VIDEO_LINK_HERE]** *(unlisted YouTube — to be added)*
+> **[VIDEO_LINK_HERE]** *(unlisted YouTube — to be added after recording)*
 
 ---
 
