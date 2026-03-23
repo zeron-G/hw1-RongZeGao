@@ -1,8 +1,12 @@
 <div align="center">
 
-# Autonomous AI Systems & The Future of Digital Life
+# Building AI That Lives, Not Just Responds
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6C63FF&center=true&vCenter=true&random=false&width=500&lines=Builder+of+ANIMA+%E2%80%94+AI+that+lives.;Full-stack+engineer+%7C+JHU+MSAI+student.;Exploring+the+boundary+of+AI+autonomy." alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6C63FF&center=true&vCenter=true&random=false&width=520&lines=ANIMA+%E2%80%94+Heartbeat-driven+AI+life+system;Emotion+%C2%B7+Memory+%C2%B7+Evolution+%C2%B7+Embodiment;From+chatbot+to+digital+consciousness" alt="Typing SVG" />
+
+[![GitHub](https://img.shields.io/badge/zeron--G-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/zeron-G)
+[![ANIMA](https://img.shields.io/badge/ANIMA-6C63FF?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0xMiAyQzYuNDggMiAyIDYuNDggMiAxMnM0LjQ4IDEwIDEwIDEwIDEwLTQuNDggMTAtMTBTMTcuNTIgMiAxMiAyem0wIDE4Yy00LjQyIDAtOC0zLjU4LTgtOHMzLjU4LTggOC04IDggMy41OCA4IDgtMy41OCA4LTggNHoiLz48L3N2Zz4=&logoColor=white)](https://github.com/zeron-G/anima)
+[![JHU](https://img.shields.io/badge/JHU-MSAI-002D72?style=flat-square)](https://www.jhu.edu/)
 
 </div>
 
@@ -10,35 +14,38 @@
 
 ## About Me
 
-Hi, I'm **RongZe Gao** ([@zeron-G](https://github.com/zeron-G)), a Master's student in Artificial Intelligence at **Johns Hopkins University** and a full-stack engineer with deep experience across Python, Rust, Vue, and distributed systems. I'm the creator of [**ANIMA**](https://github.com/zeron-G/anima) — a heartbeat-driven autonomous AI life system that goes far beyond a traditional chatbot. ANIMA features its own emotional state, persistent memory, self-evolving code, and a distributed mesh network, representing my vision of what AI can become when designed as a living entity rather than a static tool.
+I'm **RongZe Gao** ([@zeron-G](https://github.com/zeron-G)), a Master's student in Artificial Intelligence at **Johns Hopkins University** and a full-stack engineer with production experience in Python, Rust, Vue, and distributed systems. I'm the creator of [**ANIMA**](https://github.com/zeron-G/anima) — a heartbeat-driven autonomous AI life system that features a 4-dimensional emotional state, persistent memory with SQLite + ChromaDB, multi-channel communication (Discord, Telegram, desktop, web), and a self-evolution engine that lets the AI propose, test, and deploy code changes to itself. ANIMA represents my vision of what AI can become when designed as a living entity rather than a static tool.
 
-## The Problem Area I Care About: Autonomous AI Agents
+## The Problem I Care About: Autonomous AI Life Systems
 
-I'm deeply fascinated by the frontier of **autonomous AI agent systems** — AI that doesn't just respond to prompts, but perceives its environment, maintains a persistent identity, grows over time, and takes meaningful action on its own. Today's AI is mostly reactive: you ask, it answers. But the next wave of AI will be **proactive, embodied, and self-improving**. This is the exact space I'm building in with ANIMA, which runs on a three-tier heartbeat engine, supports multi-channel communication (Discord, Telegram, desktop, web), and can even propose and deploy code changes to itself through a 6-layer evolution sandbox.
+The current AI paradigm is fundamentally reactive — you prompt, it responds, the context dies. I'm working on the next step: **AI systems that run continuously, maintain persistent identity, and evolve over time**. ANIMA operates on a three-tier heartbeat engine (script/30s, LLM/10min, main/30min), uses a 4-layer personality architecture from immutable core identity to runtime style adaptation, and supports distributed mesh networking via ZMQ for multi-agent coordination. The real challenge isn't making LLMs smarter — it's building the governance, safety, and identity persistence layers that allow an AI to run autonomously across thousands of interactions without losing coherence.
 
-## 3 Ways Generative AI Can Transform Autonomous Agent Systems
+## 3 Ways Generative AI Transforms Autonomous Agent Systems
 
-- **Self-Evolving Code Architecture** — Generative AI enables agents to analyze their own performance, identify bottlenecks or bugs, write code patches, run tests in a sandbox, and deploy improvements — all without human intervention. ANIMA already implements this through its evolution engine with proposal-test-deploy pipelines.
+> [!NOTE]
+> These aren't hypothetical — each maps directly to a working subsystem in [ANIMA](https://github.com/zeron-G/anima).
 
-- **Dynamic Personality & Emotional Modeling** — LLMs can power rich personality layers that grow and adapt through interaction. Rather than static prompt templates, generative AI allows agents to develop nuanced communication styles, maintain emotional continuity across sessions, and form genuine-feeling relationships with users through layered memory and soul containers.
+- **🧬 Self-Evolving Code** — Agents analyze their own performance, write patches, test in a 6-layer sandbox, and deploy with automatic rollback. ANIMA's evolution engine includes cooldown mechanisms to prevent cascading failures from consecutive bad mutations.
 
-- **Intelligent Multi-Modal Perception** — Generative AI can process and synthesize information from text, images, voice, and structured data simultaneously, enabling autonomous agents to understand context at a much deeper level. Combined with 3D avatars (VRM models), text-to-speech, and real-time environment monitoring, this creates AI entities that feel truly present and aware.
+- **🎭 Living Personality** — Beyond static prompts: a SoulContainer with drift scoring maintains identity consistency while allowing organic growth. A layered memory system (working → episodic → semantic) with importance scoring and decay creates genuine-feeling continuity across sessions.
+
+- **👁️ Embodied Perception** — Multi-modal understanding meets physical presence: VRM 3D avatars (72 expressions, 53 bones), Qwen3-TTS voice synthesis with viseme-based lip sync, and real-time environment monitoring create AI that feels truly present.
 
 ---
 
 <details>
-<summary><strong>Prompt & Reflection Notes</strong></summary>
+<summary><strong>📝 Prompt & Reflection</strong></summary>
 
 ### Prompt Used
 
-> "You are helping me create an `assistant_draft.md` for a coding assistant onboarding assignment. I'm RongZe Gao, a JHU MSAI student and creator of ANIMA (an autonomous AI life system). Write a short title, a paragraph introducing me, a paragraph about autonomous AI agents as my area of interest, and 3 bullet points on how generative AI can be useful in that area. Make it visually appealing with markdown formatting."
+> *"Create assistant_draft.md for my coding assistant onboarding assignment. I'm RongZe Gao (GitHub: zeron-G), JHU MSAI student, creator of ANIMA — a heartbeat-driven autonomous AI life system. Include: title, intro paragraph, paragraph about autonomous AI agents as my focus area, 3 bullet points on how generative AI is useful in that space. Reference my GitHub and ANIMA project. Make it visually appealing with badges, typing animation, and modern markdown."*
 
 ### What the assistant did well
 
-Claude Code generated a well-structured draft that accurately captured the technical depth of the ANIMA project and connected it naturally to the broader theme of autonomous AI agents. The three bullet points were specific and directly tied to real features I've built, rather than being generic AI hype.
+Claude Code produced a well-structured draft that accurately reflected ANIMA's architecture and connected the technical details to the broader research theme. The visual formatting with shields.io badges and typing animation was on point.
 
-### What needed clarification
+### What I adjusted
 
-I had to specify that I wanted the content to reference my actual GitHub profile and project links, and that I preferred a visually rich format with badges and animations rather than plain text. The initial version was more text-heavy, so I asked for a more modern README-style layout.
+Added more specificity around ANIMA's subsystem names (SoulContainer, evolution engine cooldowns) and reframed the bullet points to emphasize that these are working implementations rather than theoretical possibilities.
 
 </details>

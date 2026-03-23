@@ -1,8 +1,12 @@
 <div align="center">
 
-# Autonomous AI Systems & The Future of Digital Life
+# Building AI That Lives, Not Just Responds
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6C63FF&center=true&vCenter=true&random=false&width=500&lines=Builder+of+ANIMA+%E2%80%94+AI+that+lives.;Full-stack+engineer+%7C+JHU+MSAI+student.;Exploring+the+boundary+of+AI+autonomy." alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6C63FF&center=true&vCenter=true&random=false&width=520&lines=ANIMA+%E2%80%94+Heartbeat-driven+AI+life+system;Emotion+%C2%B7+Memory+%C2%B7+Evolution+%C2%B7+Embodiment;From+chatbot+to+digital+consciousness" alt="Typing SVG" />
+
+[![GitHub](https://img.shields.io/badge/zeron--G-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/zeron-G)
+[![ANIMA](https://img.shields.io/badge/ANIMA-6C63FF?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0xMiAyQzYuNDggMiAyIDYuNDggMiAxMnM0LjQ4IDEwIDEwIDEwIDEwLTQuNDggMTAtMTBTMTcuNTIgMiAxMiAyem0wIDE4Yy00LjQyIDAtOC0zLjU4LTgtOHMzLjU4LTggOC04IDggMy41OCA4IDgtMy41OCA0LTggNHoiLz48L3N2Zz4=&logoColor=white)](https://github.com/zeron-G/anima)
+[![JHU](https://img.shields.io/badge/JHU-MSAI-002D72?style=flat-square)](https://www.jhu.edu/)
 
 </div>
 
@@ -10,39 +14,54 @@
 
 ## About Me
 
-Hi, I'm **RongZe Gao** ([@zeron-G](https://github.com/zeron-G)), a Master's student in Artificial Intelligence at **Johns Hopkins University**. Before grad school, I spent years as a full-stack engineer shipping production systems in Python, Rust, and Vue — which is exactly what led me to build [**ANIMA**](https://github.com/zeron-G/anima). ANIMA isn't a chatbot; it's an autonomous AI life system with a heartbeat engine, a 4-dimensional emotional state, persistent memory (SQLite + ChromaDB), and a code evolution pipeline that lets it patch and redeploy itself. I built it because I wanted to explore what happens when you treat AI not as a tool that waits for instructions, but as an entity that has its own rhythm and growth.
+I'm **RongZe Gao** ([@zeron-G](https://github.com/zeron-G)), a Master's student in Artificial Intelligence at **Johns Hopkins University** and a full-stack engineer with production experience in Python, Rust, Vue, and distributed systems. I built [**ANIMA**](https://github.com/zeron-G/anima) because I wanted to find out what happens when you stop treating AI as a request-response tool and start treating it as something that has its own pulse. ANIMA is a heartbeat-driven autonomous AI life system — it has a 4-dimensional emotional state, persistent memory (SQLite + ChromaDB with RRF fusion retrieval), multi-channel presence across Discord, Telegram, desktop, and web interfaces, and a self-evolution engine that lets the AI propose, sandbox-test, and deploy code changes to its own codebase. It's not a chatbot with extra features; it's an experiment in what "alive" might mean for software.
 
-## The Problem Area I Care About: Autonomous AI Agents
+## The Problem I Care About: Autonomous AI Life Systems
 
-I'm focused on **autonomous AI agent systems** — AI that perceives its environment, maintains a persistent identity, and takes meaningful action without being explicitly told to. Most AI today is stateless and reactive. The shift I care about is toward agents that run continuously, accumulate experience, and improve over time. In ANIMA, this plays out through a three-tier heartbeat (script/30s, LLM/10min, main/30min), a 4-layer personality system where Layer 0 is immutable identity and Layer 3 is runtime style adaptation, and an evolution engine that proposes code changes through a 6-layer sandbox before deploying them. The hard problems here aren't just about LLM capability — they're about governance, safety, and identity persistence across thousands of interactions.
+Most AI today is **stateless, reactive, and disposable** — every conversation starts from zero. I'm building toward something fundamentally different: AI systems that run continuously, accumulate experience, maintain identity, and grow without human hand-holding. In ANIMA, this takes shape through:
 
-## 3 Ways Generative AI Can Transform Autonomous Agent Systems
+| Layer | What It Does | Implementation |
+|:-----:|:-------------|:---------------|
+| **Heartbeat** | Keeps the AI "alive" on three timescales | Script/30s · LLM/10min · Main/30min |
+| **Personality** | 4-layer identity from immutable core to runtime adaptation | `core.md` → `personality.md` → `feelings.md` → SoulContainer |
+| **Memory** | Persistent, decaying, importance-scored recollection | SQLite + ChromaDB + RRF retrieval + summarization |
+| **Evolution** | Self-modifying code with safety governance | 6-layer sandbox → test → deploy → rollback |
+| **Network** | Distributed multi-agent mesh coordination | ZMQ gossip protocol with brain-split detection |
 
-- **Self-Evolving Code Architecture** — Generative AI enables agents to analyze their own performance, identify bugs, write patches, test them in isolation, and deploy improvements autonomously. In ANIMA, this is implemented through a proposal-test-deploy pipeline with rollback safety. The key challenge I've encountered is balancing evolution speed with stability — consecutive failures need cooldown mechanisms to prevent cascading breakage.
+The hard problem isn't making LLMs smarter. It's **governance** — building the safety rails, identity persistence, and drift detection that allow an autonomous AI to run across thousands of interactions without losing coherence or going off the rails.
 
-- **Dynamic Personality & Emotional Modeling** — LLMs can power personality layers that grow through interaction. ANIMA uses a SoulContainer with drift scoring to keep responses consistent with the agent's established identity, while still allowing gradual personality evolution. This is more nuanced than simple prompt engineering — it requires tracking emotional state across sessions and letting the agent's communication style develop organically.
+## 3 Ways Generative AI Transforms Autonomous Agent Systems
 
-- **Intelligent Multi-Modal Perception & Embodiment** — Generative AI can synthesize text, images, voice, and structured data to give agents genuine situational awareness. ANIMA combines this with a VRM 3D avatar (72 expressions, 53 bones), Qwen3-TTS for voice synthesis, and viseme-based lip sync. The result is an AI that doesn't just understand you — it feels present in the conversation.
+> [!NOTE]
+> These aren't hypothetical — each maps directly to a working subsystem in [ANIMA](https://github.com/zeron-G/anima).
+
+- **🧬 Self-Evolving Code** — Agents analyze their own performance, write patches, test in a 6-layer sandbox, and deploy with automatic rollback. ANIMA's evolution engine includes cooldown mechanisms (`consecutive_failures` tracking, exponential backoff) to prevent cascading failures from consecutive bad mutations. The latest fix I shipped was a bug where the cooldown counter never reset — exactly the kind of subtle governance issue that makes autonomous code evolution hard.
+
+- **🎭 Living Personality** — Beyond static prompts: ANIMA's SoulContainer enforces style consistency through drift scoring while allowing gradual personality evolution. The 4-layer system means Layer 0 (core identity in `core.md`) is immutable, while Layer 3 (runtime SoulContainer) adapts in real-time. A layered memory system with importance scoring and temporal decay creates genuine-feeling continuity — the AI remembers what matters and naturally forgets what doesn't.
+
+- **👁️ Embodied Perception** — Multi-modal understanding meets physical presence. ANIMA's avatar system features a VRM 3D model (Flare: 72 expressions, 53 bones), Qwen3-TTS for local voice synthesis on CUDA, and viseme-based lip synchronization. Combined with three-axis cognitive routing (Human Axis → Self Axis → World Axis), the result is an AI that doesn't just process your message — it perceives its situation, reflects on itself, and observes the world around it.
 
 ---
 
 <details>
-<summary><strong>Manual Edit Notes</strong></summary>
+<summary><strong>📝 Edit Notes</strong></summary>
 
-### What I changed
+### What I changed from the draft
 
-1. **Revised the "About Me" paragraph for clarity and authenticity.** The assistant's version said I had "deep experience across Python, Rust, Vue, and distributed systems" — which is true but reads like a resume bullet. I rewrote it to explain *why* I built ANIMA and what motivated the project, making it more personal and less like a LinkedIn summary.
+1. **Rewrote the "About Me" opening** — The draft version listed my skills like a resume. I replaced it with the actual motivation behind building ANIMA ("I wanted to find out what happens when you stop treating AI as a request-response tool"), which better captures why the project exists.
 
-2. **Added specific technical details from my own experience.** In the "Problem Area" section, I added concrete details about ANIMA's three-tier heartbeat timing (30s/10min/30min), the 4-layer personality architecture, and the governance challenges — things that only I would know from actually building the system. I also added the insight that the hard problems are about governance and safety, not just LLM capability.
+2. **Added the architecture table** — The "Problem Area" section was a dense paragraph. I restructured it into a table showing ANIMA's five core subsystems with their implementations, making the technical architecture immediately scannable.
 
-3. **Rewrote the third bullet point.** The assistant's original version — *"Generative AI can process and synthesize information from text, images, voice, and structured data simultaneously, enabling autonomous agents to understand context at a much deeper level"* — was too generic and could describe any AI system. I replaced it with specific implementation details from ANIMA (VRM avatar specs, Qwen3-TTS, viseme lip sync) and reframed the point around embodiment rather than just perception.
+3. **Added real debugging context** — In the first bullet point, I added the `consecutive_failures` cooldown bug as a concrete example. This is a real issue from ANIMA's git history (`2fb125a`) — the kind of detail that shows the difference between describing autonomous code evolution and actually building it.
 
-### Why I changed it
+### Why
 
-The assistant produced a solid structural draft but leaned too heavily on general AI industry language. My edits grounded everything in the actual technical decisions and trade-offs I've faced while building ANIMA. The goal was to make the document sound like it was written by someone who has built these systems, not just read about them.
+The draft was accurate but read like a project description. The final version reads more like a builder's perspective — less "here's what it does" and more "here's what I learned building it and why these problems are hard."
 
-### One thing the assistant wrote that I didn't keep
+### One thing from the draft I didn't keep
 
-The phrase *"representing my vision of what AI can become when designed as a living entity rather than a static tool"* in the original About Me section. It's the kind of grand statement that sounds impressive but doesn't actually say anything concrete. I replaced it with a specific explanation of ANIMA's architecture and my motivation for building it.
+> *"ANIMA represents my vision of what AI can become when designed as a living entity rather than a static tool."*
+
+Replaced with: *"It's not a chatbot with extra features; it's an experiment in what 'alive' might mean for software."* — Same idea, less grandiose, more honest.
 
 </details>
