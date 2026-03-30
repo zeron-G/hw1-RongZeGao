@@ -7,6 +7,7 @@
 [![GitHub](https://img.shields.io/badge/zeron--G-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/zeron-G)
 [![ANIMA](https://img.shields.io/badge/ANIMA-6C63FF?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0xMiAyQzYuNDggMiAyIDYuNDggMiAxMnM0LjQ4IDEwIDEwIDEwIDEwLTQuNDggMTAtMTBTMTcuNTIgMiAxMiAyem0wIDE4Yy00LjQyIDAtOC0zLjU4LTgtOHMzLjU4LTggOC04IDggMy41OCA4IDgtMy41OCA0LTggNHoiLz48L3N2Zz4=&logoColor=white)](https://github.com/zeron-G/anima)
 [![JHU](https://img.shields.io/badge/JHU-MSAI-002D72?style=flat-square)](https://www.jhu.edu/)
+[![RongZeGao](https://img.shields.io/badge/RongZeGao-002D72?style=flat-square)](https://www.rongzegao.com/)
 
 </div>
 
