@@ -56,7 +56,7 @@ d0ad0e7 Initial repository setup with empty project files
 
 ## Walkthrough Video
 
-> **[VIDEO_LINK_HERE]** *(unlisted YouTube — to be added after recording)*
+> **[VIDEO_LINK_HERE](https://youtu.be/lgGCkP7GoiY)**
 
 ---
 
